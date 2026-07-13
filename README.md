@@ -2,7 +2,7 @@
 
 ## Project overview
 
-This project investigates fraudulent financial transactions using exploratory data analysis, feature engineering, class-imbalance techniques, and several machine-learning models. The complete workflow is contained in `Fraud_Detection_CaseStudy (2).ipynb`.
+This project investigates fraudulent financial transactions using exploratory data analysis, feature engineering, class-imbalance techniques, and several machine-learning models. The complete workflow is contained in `Fraud_Detection_CaseStudy.ipynb`.
 
 The main goal was not simply to maximize accuracy. Fraud cases represent a very small percentage of the data, so a model can achieve high accuracy while still missing many fraudulent transactions. For that reason, I compared models using fraud precision, recall, F1 score, ROC AUC, and PR AUC.
 
@@ -106,7 +106,7 @@ Removing the merchant feature reduced baseline XGBoost recall from `0.806` to `0
 
 ## Repository contents
 
-- `Fraud_Detection_CaseStudy (2).ipynb`: the complete analysis, modeling, evaluation, and interpretation workflow.
+- `Fraud_Detection_CaseStudy.ipynb`: the complete analysis, modeling, evaluation, and interpretation workflow.
 - `README.md`: project documentation.
 
 The dataset is expected to be named `fraud.csv` and placed in the same directory as the notebook. It is not included here.
@@ -121,7 +121,7 @@ The dataset is expected to be named `fraud.csv` and placed in the same directory
 pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn catboost xgboost shap jupyter
 ```
 
-4. Open `Fraud_Detection_CaseStudy (2).ipynb`.
+4. Open `Fraud_Detection_CaseStudy.ipynb`.
 5. Run the cells from top to bottom.
 
 ## Tools and libraries
